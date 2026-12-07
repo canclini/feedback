@@ -19,7 +19,7 @@
     {
       "id": "zahlenfuchs-web",
       "name": "Zahlenfuchs",
-      "origins": ["https://www.zahlenfuchs.ch"],
+      "origins": ["https://zahlenfuchs.ch", "https://www.zahlenfuchs.ch"],
       "repo": "canclini/zahlenfuchs-website",
       "branch": "main",
       "local_path": "~/Projects/zahlenfuchs/zahlenfuchs.web"
